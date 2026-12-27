@@ -1,0 +1,6 @@
+{
+  "name": "Brainrot",
+  "description": "A dark gamified anti-doomscrolling and focus tracker that protects your Brain Health score with mindful interventions, a circular Pomodoro timer, and daily resistance logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
